@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: >-
+  CLARIAH-AT survey on IIIF resources in Digital Scholarly
+  Editions
+message: >-
+  If you use this dataset, please cite it using the metadata
+  from this file.
+type: dataset
+authors:
+  - given-names: Lydia
+    family-names: Eder
+    orcid: 'https://orcid.org/0009-0003-2540-7659'
+  - given-names: Stephan
+    family-names: Kurz
+    email: stephan.kurz@oeaw.ac.at
+    affiliation: >-
+      Austrian Academy of Sciences, Institute for Habsburg
+      and Balkan Studies
+    orcid: 'https://orcid.org/0000-0003-2546-2570'
+repository-code: 'https://github.com/KONDE-AT/IIIF-survey'
+abstract: >-
+  Tabular data on use and implementation of IIIF
+  technologies in digital scholarly editions, with a focus
+  on the projects within CLARIAH-AT
+keywords:
+  - IIIF
+  - digital scholarly edition
+  - facsimiles
+  - CLARIAH-AT
+license: CC-BY-4.0
