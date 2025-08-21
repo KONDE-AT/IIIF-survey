@@ -49,6 +49,8 @@ Extending the data to digital scholarly editions beyond the CLARIAH-AT scope
 - helligkeit [brightness]: binary: is a brightness slider implemented in the viewer? 
 - Comments [comments]: more comments, esp. on additional functionality
 
+Caveat: some fields contain multiple values separated by `|` within the CSV.
+
 ## Licence
 
 The data and this README are licenced under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/). 
